@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real-Time Currency Converter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="converter-card">
+    <h1>Currency Converter</h1>
+    <p class="subtitle">Convert currencies using real-time exchange rates.</p>
+
+    <div class="field-group">
+      <label for="amount">Amount</label>
+      <input id="amount" type="number" min="0" step="any" value="1" />
+    </div>
+
+    <div class="field-row">
+      <div class="field-group">
+        <label for="from-currency">From</label>
+        <select id="from-currency"></select>
+      </div>
+
+      <div class="field-group">
+        <label for="to-currency">To</label>
+        <select id="to-currency"></select>
+      </div>
+    </div>
+
+    <button id="convert-btn" class="convert-btn">Convert</button>
+
+    <div class="result-panel" aria-live="polite">
+      <p id="exchange-rate">Loading exchange rates...</p>
+      <p id="result"></p>
+    </div>
+
+    <p class="note">Powered by exchangerate.host for free real-time currency conversion.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
